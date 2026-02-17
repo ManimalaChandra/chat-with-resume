@@ -1,0 +1,7 @@
+anthropic          # Claude API client
+chromadb           # Vector store for embeddings
+pypdf              # PDF text extraction
+sentence-transformers  # Local embedding model (free)
+python-dotenv      # Load .env variables
+fastapi            # API server
+uvicorn            # ASGI server for FastAPI
